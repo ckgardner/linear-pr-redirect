@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PR links \u2192 Linear",
-  "version": "2.2.0",
+  "version": "2.4.0",
   "description": "Opens GitHub PR links clicked in other apps (Slack, Claude) in Linear's review page, reusing a tab already showing that review. Typed or pasted URLs stay on GitHub.",
   "permissions": [
     "webNavigation",
